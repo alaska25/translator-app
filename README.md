@@ -22,3 +22,13 @@ cd backend && npm run dev
 
 # 7. Run frontend
 cd frontend && npm run dev
+
+Key Features
+
+What this app does:
+
+- Translate text between 8+ languages using LibreTranslate (free, open source)
+- Auto-detect source language
+- Save every translation to MongoDB with timestamps
+- View the last 20 translations in history
+- Delete individual history items
